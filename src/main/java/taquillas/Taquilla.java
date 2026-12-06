@@ -53,7 +53,7 @@ public class Taquilla {
         while ((cliente = cola.poll()) != null) {
             //Muestra hilo, cliente y entradas que pide
             String nombreHilo = Thread.currentThread().getName();
-            System.out.println("[" + nombreHilo + "] Atendiendo a " + cliente.getNombre() + ", que solicita " + cliente.getNumEntradas() + " entradas.");
+            System.out.println("[" + nombreHilo + "] Atendiendo a " + cliente.getNombre() + ", entradas que solicita: " + cliente.getNumEntradas() +".");
 
             try {
                 Thread.sleep(100); // simulación del tiempo de atención en taquilla a un cliente
