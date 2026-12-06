@@ -3,16 +3,20 @@ package laboratorio;
 import java.util.Objects;
 
 public class Justificante {
+
+    //Atributos
     private String idEncargo;
     private int importeTotal;
     private String hiloImpresion;
 
+    //Constructor
     public Justificante(String idEncargo, int importeTotal, String hiloImpresion) {
         setIdEncargo(idEncargo);
         setImporteTotal(importeTotal);
         setHiloImpresion(hiloImpresion);
     }
 
+    //Getters and Setters
     public String getIdEncargo() {
         return idEncargo;
     }
