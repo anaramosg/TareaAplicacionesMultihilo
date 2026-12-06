@@ -98,6 +98,6 @@ public class Main {
         }
         System.out.println();
         System.out.println("Total de entradas vendidas: " + entradasVendidas.size());
-        System.out.println("Total de localidades restantes: " + (concierto.getAforoInicial() - entradasVendidas.size()));
+        System.out.println("Total de localidades restantes: " + concierto.getLocalidadesRestantes());
     }
 }
