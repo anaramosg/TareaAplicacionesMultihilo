@@ -17,10 +17,7 @@ public class Taquilla {
         setRefConcierto(refConcierto);
     }
 
-    //Getters and Setters(validados)
-    public String getNombre() {
-        return nombre;
-    }
+    //Setters(validados)
 
     public void setNombre(String nombre) {
         Objects.requireNonNull(nombre, "ERROR: El nombre de la taquilla no puede ser nulo.");
@@ -29,17 +26,9 @@ public class Taquilla {
         this.nombre = nombre;
     }
 
-    public Queue<Cliente> getCola() {
-        return cola;
-    }
-
     public void setCola(Queue<Cliente> cola) {
         Objects.requireNonNull(cola, "ERROR: La cola de clientes no puede ser nula.");
         this.cola = cola;
-    }
-
-    public Concierto getRefConcierto() {
-        return refConcierto;
     }
 
     public void setRefConcierto(Concierto refConcierto) {

@@ -19,11 +19,7 @@ public class Concierto {
         entradasVendidas = new ArrayList<>();
     }
 
-    //Getters and Setters
-    public int getAforoInicial() {
-        return aforoInicial;
-    }
-
+    //Setters
     public void setAforoInicial(int aforoInicial) {
         if(aforoInicial < 1)
             throw new IllegalArgumentException("ERROR: El aforo inicial debe ser mayor que cero.");
