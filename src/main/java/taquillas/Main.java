@@ -6,7 +6,7 @@ import java.util.Objects;
 import java.util.Queue;
 
 public class Main {
-    // Clase 1: hilo que extiende Thread
+
     public static class HiloTaquilla extends Thread {
         private Taquilla taquilla;
 
@@ -26,7 +26,6 @@ public class Main {
     }
 
     public static class TareaTaquilla implements Runnable {
-        // lo mismo: atributo, constructor y run()
         private Taquilla taquilla;
 
         public TareaTaquilla(Taquilla taquilla) {
@@ -49,15 +48,15 @@ public class Main {
         Concierto concierto = new Concierto(10); //aforo inicial de 10 entradas
         //Colas de clientes para cada taquilla
         Queue<Cliente> cola1 = new LinkedList<>();
-        cola1.add(new Cliente("Cliente 1", 2));
-        cola1.add(new Cliente("Cliente 2", 1));
+        cola1.add(new Cliente("María", 2));
+        cola1.add(new Cliente("Juan", 1));
         Queue<Cliente> cola2 = new LinkedList<>();
-//        cola2.add(new Cliente("Cliente 3", 3));
-        cola2.add(new Cliente("Cliente 4", 1));
-        cola2.add(new Cliente("Cliente 5", 1));
-        cola2.add(new Cliente("Cliente 6", 1));
+        cola2.add(new Cliente("Pablo", 3));
+        cola2.add(new Cliente("Elena", 1));
+        cola2.add(new Cliente("Mario", 1));
+        cola2.add(new Cliente("Carlos", 1));
         Queue<Cliente> cola3 = new LinkedList<>();
-        cola3.add(new Cliente ("Cliente 7", 2));
+        cola3.add(new Cliente("Ana", 2));
 
         //Creación de las tres taquillas
         Taquilla taquilla1 = new Taquilla("Madrid", cola1, concierto);
@@ -88,12 +87,11 @@ public class Main {
             Thread.currentThread().interrupt(); //restaura la interrupción
         }
 
-        // 7. Informe
+        //Informe final de la venta de entradas
         System.out.println("Informe de la atención en las taquillas:");
         List<Entrada> entradasVendidas = concierto.getEntradasVendidas();
 
         for (Entrada entrada : entradasVendidas) {
-            // muestra: número de entrada, nombre del cliente y taquilla
             System.out.println("Entrada " + entrada.getIdEntrada() + ": Cliente " + entrada.getNombreCliente() + ", Taquilla " + entrada.getNombreTaquilla());
         }
         System.out.println();
